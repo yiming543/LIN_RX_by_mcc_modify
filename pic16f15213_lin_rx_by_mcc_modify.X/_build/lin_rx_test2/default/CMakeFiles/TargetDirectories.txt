@@ -1,0 +1,4 @@
+D:/yiming/00work/lin_rx_test2.X/_build/lin_rx_test2/default/CMakeFiles/lin_rx_test2_default_default_XC8_compile.dir
+D:/yiming/00work/lin_rx_test2.X/_build/lin_rx_test2/default/CMakeFiles/lin_rx_test2_default_image_atG2X3Pb.dir
+D:/yiming/00work/lin_rx_test2.X/_build/lin_rx_test2/default/CMakeFiles/edit_cache.dir
+D:/yiming/00work/lin_rx_test2.X/_build/lin_rx_test2/default/CMakeFiles/rebuild_cache.dir

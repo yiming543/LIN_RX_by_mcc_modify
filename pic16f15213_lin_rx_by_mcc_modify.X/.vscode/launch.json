@@ -1,0 +1,18 @@
+{
+    // 使用 IntelliSense 以得知可用的屬性。
+    // 暫留以檢視現有屬性的描述。
+    // 如需詳細資訊，請瀏覽: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "啟動 {專案名稱}：{配置名稱}",
+            "type": "mplab-core-da",
+            "request": "launch",
+            "project": "lin_rx_test2",
+            "configuration": "default",
+            "stopOnEntry": true,
+            "preLaunchTask": "lin_rx_test2: default - Full Build",
+            "program": "d:\\yiming\\00work\\lin_rx_test2.X\\out\\lin_rx_test2\\default.elf"
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+# ninja log v7
+109	3984	7950717801582123	CMakeFiles/lin_rx_test2_default_default_XC8_compile.dir/D_/yiming/00work/lin_rx_test2.X/mcc_generated_files/device_config.c.p1	95e2cabe61363f40
+146	4577	7950717801944162	CMakeFiles/lin_rx_test2_default_default_XC8_compile.dir/D_/yiming/00work/lin_rx_test2.X/mcc_generated_files/eusart1.c.p1	c6bda1206aed2665
+11	4586	7950717800613958	CMakeFiles/lin_rx_test2_default_default_XC8_compile.dir/D_/yiming/00work/lin_rx_test2.X/main.c.p1	fc5f65e7fe7fe54e
+71	4615	7950717801204604	CMakeFiles/lin_rx_test2_default_default_XC8_compile.dir/D_/yiming/00work/lin_rx_test2.X/mcc_generated_files/LINDrivers/lin_slave.c.p1	8688387880a388ad
+46	4641	7950717800950554	CMakeFiles/lin_rx_test2_default_default_XC8_compile.dir/D_/yiming/00work/lin_rx_test2.X/mcc_generated_files/LINDrivers/lin_app.c.p1	94d37079fe563946
+327	4775	7950717803771987	CMakeFiles/lin_rx_test2_default_default_XC8_compile.dir/D_/yiming/00work/lin_rx_test2.X/mcc_generated_files/pin_manager.c.p1	1539a942e0a337aa
+199	4898	7950717802478027	CMakeFiles/lin_rx_test2_default_default_XC8_compile.dir/D_/yiming/00work/lin_rx_test2.X/mcc_generated_files/interrupt_manager.c.p1	bbd3f65073d5ce44
+269	5110	7950717803212470	CMakeFiles/lin_rx_test2_default_default_XC8_compile.dir/D_/yiming/00work/lin_rx_test2.X/mcc_generated_files/mcc.c.p1	9e07c298bafce93e
+400	5197	7950717804504326	CMakeFiles/lin_rx_test2_default_default_XC8_compile.dir/D_/yiming/00work/lin_rx_test2.X/mcc_generated_files/tmr0.c.p1	fe6e53b900b0bcea
+5197	8636	7950717852455046	D:/yiming/00work/lin_rx_test2.X/out/lin_rx_test2/default.elf	8bac99633d0917d9

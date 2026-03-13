@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+  <executable name="D:\yiming\00work\lin_rx_test2.X\out\lin_rx_test2\default.hex">
+    <memory name="program">
+      <units>words</units>
+      <length>2048</length>
+      <used>1462</used>
+      <free>586</free>
+    </memory>
+    <memory name="data">
+      <units>bytes</units>
+      <length>256</length>
+      <used>105</used>
+      <free>151</free>
+    </memory>
+  </executable>
+</project>
